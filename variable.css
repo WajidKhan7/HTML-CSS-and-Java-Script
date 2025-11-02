@@ -1,0 +1,9 @@
+body{
+    background-color: black;
+    color: white;
+    font: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-style: italic;
+    text-shadow: chartreuse;
+}
